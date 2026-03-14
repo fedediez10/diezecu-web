@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DIEZ ECU | Reparación Automotriz</title>
+    <meta
+      name="description"
+      content="Servicio profesional de reparación de ECUs, diagnóstico electrónico, inmovilizador off y soluciones automotrices avanzadas."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+      crossorigin=""
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="topbar">
+      <div class="container topbar__inner">
+        <span>Diagnóstico electrónico profesional</span>
+        <span>Reparación de ECUs de calle y competición</span>
+        <span>Atención por turnos y consultas online</span>
+      </div>
+    </div>
+
+    <header class="header" id="inicio">
+      <div class="container header__inner">
+        <a href="#inicio" class="brand" aria-label="Ir al inicio">
+          <img src="assets/logo.png" alt="Logo DIEZ ECU" />
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+          <span></span><span></span><span></span>
+        </button>
+
+        <nav class="nav" id="mainNav">
+          <a href="#servicios">Servicios</a>
+          <a href="#mapa">Ubicación</a>
+          <a href="#contacto" class="btn btn--small">Solicitar diagnóstico</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero__grid"></div>
+        <div class="container hero__content">
+          <div class="hero__copy reveal">
+            <p class="eyebrow">Electrónica automotriz de alto nivel</p>
+            <h1>Soluciones reales para fallas electrónicas complejas.</h1>
+            <p class="hero__lead">
+              Reparación de ECUs, inmovilizador off, diagnóstico avanzado,
+              pruebas técnicas y atención profesional para vehículos de calle,
+              proyecto y competición.
+            </p>
+
+            <div class="hero__actions">
+              <a href="#contacto" class="btn">Pedir presupuesto</a>
+              <a href="#servicios" class="btn btn--ghost">Ver servicios</a>
+            </div>
+
+            <ul class="hero__bullets">
+              <li>Diagnóstico preciso y enfoque técnico</li>
+              <li>Comunicación clara durante todo el proceso</li>
+              <li>Trabajo orientado a resultados medibles</li>
+            </ul>
+          </div>
+
+          <div class="hero__card reveal reveal-delay">
+            <div class="hero-card__glow"></div>
+            <img src="assets/logo.png" alt="DIEZ ECU Reparación Automotriz" class="hero-card__logo" />
+            <div class="hero-card__stats">
+              <article>
+                <strong>ECUs</strong>
+                <span>Diagnóstico y reparación</span>
+              </article>
+              <article>
+                <strong>Immo off</strong>
+                <span>Soluciones para inmovilizador</span>
+              </article>
+              <article>
+                <strong>Pruebas</strong>
+                <span>Verificación antes de entrega</span>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="stats">
+        <div class="container stats__grid reveal">
+          <article>
+            <strong>Atención técnica</strong>
+            <span>Evaluación inicial y seguimiento</span>
+          </article>
+          <article>
+            <strong>Equipos especializados</strong>
+            <span>Instrumentación y diagnóstico electrónico</span>
+          </article>
+          <article>
+            <strong>Respuesta profesional</strong>
+            <span>Procesos claros y trazables</span>
+          </article>
+          <article>
+            <strong>Soporte post-servicio</strong>
+            <span>Acompañamiento luego de la entrega</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="counter-section" aria-label="Clientes satisfechos">
+        <div class="container counter__grid reveal">
+          <article class="counter-item">
+            <span class="counter__number" data-target="50">+50</span>
+            <strong>Consultas</strong>
+          </article>
+          <article class="counter-item">
+            <span class="counter__number" data-target="30">+30</span>
+            <strong>Clientes</strong>
+          </article>
+          <article class="counter-item">
+            <span class="counter__number" data-target="10">+10</span>
+            <strong>ECUs arregladas</strong>
+          </article>
+          <p class="counter__note">El último año</p>
+        </div>
+      </section>
+
+      <section class="section section--soft" id="servicios">
+        <div class="container">
+          <div class="section__heading reveal">
+            <p class="eyebrow">Servicios</p>
+            <h2>Todo lo necesario para resolver la electrónica de tu vehículo.</h2>
+            <p>
+              Una propuesta visual y profesional pensada para transmitir
+              confianza, capacidad técnica y atención enfocada en cada caso.
+            </p>
+          </div>
+
+          <div class="services-grid">
+            <article class="service-card reveal">
+              <div class="service-card__icon">01</div>
+              <h3>Reparación de ECUs</h3>
+              <p>
+                Detección de fallas, revisión técnica, intervención electrónica y
+                pruebas funcionales antes de la entrega.
+              </p>
+            </article>
+            <article class="service-card reveal reveal-delay">
+              <div class="service-card__icon">02</div>
+              <h3>Immo off</h3>
+              <p>
+                Soluciones específicas para inmovilizador en casos compatibles,
+                con análisis previo y explicación del procedimiento.
+              </p>
+            </article>
+            <article class="service-card reveal reveal-delay-2">
+              <div class="service-card__icon">03</div>
+              <h3>Diagnóstico avanzado</h3>
+              <p>
+                Lectura, análisis y orientación técnica para encontrar el origen
+                real de la falla y evitar cambios innecesarios.
+              </p>
+            </article>
+            <article class="service-card reveal">
+              <div class="service-card__icon">04</div>
+              <h3>Soporte para proyectos</h3>
+              <p>
+                Atención para preparaciones especiales, vehículos modificados y
+                necesidades de competición o laboratorio.
+              </p>
+            </article>
+            <article class="service-card reveal reveal-delay">
+              <div class="service-card__icon">05</div>
+              <h3>Pruebas y validación</h3>
+              <p>
+                Revisión posterior al trabajo para verificar estabilidad,
+                funcionamiento y consistencia del resultado.
+              </p>
+            </article>
+            <article class="service-card reveal reveal-delay-2">
+              <div class="service-card__icon">06</div>
+              <h3>Asesoramiento técnico</h3>
+              <p>
+                Explicaciones claras para talleres, clientes finales y proyectos
+                que necesitan una segunda mirada profesional.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--soft" id="mapa">
+        <div class="container map-layout">
+          <div class="section__heading reveal">
+            <p class="eyebrow">Mapa y cobertura</p>
+            <h2>Ubicación visible y contacto rápido.</h2>
+            <p>
+              Dejé el mapa listo con una ubicación editable. Cambiás coordenadas,
+              dirección y listo.
+            </p>
+            <div class="contact-mini">
+              <div>
+                <strong>Dirección</strong>
+                <span>El Challao · Las Heras, Mendoza</span>
+              </div>
+              <div>
+                <strong>Horario</strong>
+                <span>Lun a Vie · 9:00 a 18:00</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="map-card reveal reveal-delay">
+            <div id="map"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="contacto">
+        <div class="container contact-layout">
+          <div class="contact-copy reveal">
+            <p class="eyebrow">Contacto</p>
+            <h2>Solicitá tu diagnóstico o presupuesto.</h2>
+            <p>
+              Escribinos por WhatsApp o por email para turnos y consultas técnicas.
+            </p>
+
+            <div class="contact-points">
+              <article>
+                <strong>WhatsApp</strong>
+                <span>+54 9 261 333 5224</span>
+              </article>
+              <article>
+                <strong>Email</strong>
+                <span>federicoricardo102@gmail.com</span>
+              </article>
+              <article>
+                <strong>Atención</strong>
+                <span>Turnos y consultas técnicas</span>
+              </article>
+            </div>
+            <div class="form-actions" style="margin-top: 1.5rem;">
+              <a
+                class="btn"
+                href="https://wa.me/5492613335224?text=Hola%20DIEZ%20ECU%2C%20quiero%20hacer%20una%20consulta."
+                target="_blank"
+                rel="noreferrer"
+                >Contactar por WhatsApp</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div class="footer__brand">
+          <img src="assets/logo.png" alt="Logo DIEZ ECU" />
+          <p>
+            Reparación automotriz con identidad visual sólida, estilo técnico y
+            enfoque profesional.
+          </p>
+        </div>
+
+        <div class="footer__links">
+          <a href="#servicios">Servicios</a>
+          <a href="#mapa">Mapa</a>
+          <a href="#contacto">Contacto</a>
+        </div>
+      </div>
+    </footer>
+
+    <a
+      class="floating-whatsapp"
+      href="https://wa.me/5492613335224?text=Hola%20DIEZ%20ECU%2C%20quiero%20hacer%20una%20consulta."
+      target="_blank"
+      rel="noreferrer"
+      aria-label="Contactar por WhatsApp"
+      ><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="32" height="32" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a
+    >
+
+    <script
+      src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+      integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+      crossorigin=""
+    ></script>
+    <script src="main.js"></script>
+  </body>
+</html>
